@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inventario</title>
+</head>
+<body>
+
+    <h2>INVENTARIO</h2>
+
+    <input type="text" id="buscar" placeholder="Buscar producto...">
+    <br><br>
+
+    <table border="1">
+
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Producto</th>
+                <th>Categoria</th>
+                <th>Precio</th>
+                <th>Cantidad</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>001</td>
+                <td>Camiseta básica</td>
+                <td>ropa</td>
+                <td class="precio">100</td>
+                <td><input type="number" placeholder="ingresa cantidad" class="cantidad"></td>
+                <td class="total">10000</td>
+            </tr>
+            <tr>
+                <td>002</td>
+                <td>Pantalón de mezclilla</td>
+                <td>ropa</td>
+                <td class="precio">150</td>
+                <td><input type="number" placeholder="ingresa cantidad" class="cantidad"></td>
+                <td class="total">25000</td>
+            </tr>
+            <tr>
+                <td>003</td>
+                <td>Audífonos inalámbricos</td>
+                <td>Electrónica</td>
+                <td class="precio">350</td>
+                <td><input type="number" placeholder="ingresa cantidad" class="cantidad"></td>
+                <td class="total">210000</td>
+            </tr>
+            <tr>
+                <td>004</td>
+                <td>Silla</td>
+                <td>Hogar</td>
+                <td class="precio">130</td>
+                <td><input type="number" placeholder="ingresa cantidad" class="cantidad"></td>
+                <td class="total">130000</td>
+            </tr>
+            <tr>
+                <td>005</td>
+                <td>Teclado mecánico</td>
+                <td>Gamer</td>
+                <td class="precio">850</td>
+                <td><input type="number" placeholder="ingresa cantidad" class="cantidad"></td>
+                <td class="total">425000</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="5">TOTAL GENERAL</td>
+                <td id="granTotal">0</td>
+            </tr>
+        </tfoot>
+    </table>
+
+<script src="calculo.js"></script>
+
+<script src="busqueda.js"></script>
+
+</body>
+</html>

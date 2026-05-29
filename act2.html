@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+        <meta charset="UTF-8">
+        <title>Formulario</title>
+</head>
+
+<body>
+        <form id="formulario">
+                <label for="nombre">Nombre del producto</label> <br>
+                <input type="text" id="nombre">
+                <br>
+                <label for="categoria">Categoria:</label> <br>
+                <select id="categoria" name="categoria" name="nombre">
+                        <option value="electronica">Electronica</option>
+                        <option value="hogar">Hogar</option>
+                        <option value="ropa">Ropa</option>
+                        <option value="gamer">Gamer</option>
+                </select>
+                <br>
+                <label for="categoria">cantidad</label> <br>
+                <input type="number" id="cantidad" name="cantidad">
+                <br>
+                <label for="precio">precio</label> <br>
+                <input type="number" id="precio" name="precio">
+                <br>
+                <label for="descripcion">descripcion</label> <br>
+                <textarea id="descripcion" name="descripcion"></textarea>
+                <br>
+                <button type="submit">GUARDAR</button>
+
+        </form>
+
+
+        <script src="formulario.js"></script>
+        
+
+</body>
+
+</html>
